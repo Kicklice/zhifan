@@ -18,13 +18,13 @@
 
 | 文件 | 说明 |
 |---|---|
-| [zhifan-1.1.0-unsigned.hap](https://github.com/Kicklice/zhifan/releases/download/v1.1.0/zhifan-1.1.0-unsigned.hap) | HarmonyOS 6.1.1 / API 24，无签名 |
+| [zhifan-1.1.1-unsigned.hap](https://github.com/Kicklice/zhifan/releases/download/v1.1.1/zhifan-1.1.1-unsigned.hap) | HarmonyOS 6.1.1 / API 24，无签名 |
 | [SHA256SUMS.txt](SHA256SUMS.txt) | 文件校验值 |
 
 SHA-256：
 
 ```text
-AAAEC74F508B445E63F42321A6CCC8D99F21F47EC2D268E56C6989F35B18ACBF
+8E33D3457210CD5E8BB80BC0B2C091F310C7477DC0102694A9EDC2CB33802FF2
 ```
 
 > **重要：无签名 HAP 不能直接安装。**
@@ -142,14 +142,23 @@ HAP 内置的本地公式渲染依赖 arm64-v8a，主要面向 HarmonyOS 手机�
 
 ---
 
+## v1.1.1 变更
+
+- 答案生成、追问改为只保留格式约束，删除内容、长度、步骤限制
+- 答案生成、追问启用 `thinking`，`max_tokens` 提升到 32768
+- 识别、分析、每日计划仍保持不推理
+- Prompt 版本升到 `v4.1`
+
+---
+
 ## 版本
 
 | 项目 | 内容 |
 |---|---|
-| 版本 | 1.1.0 |
+| 版本 | 1.1.1 |
 | 构建 | HarmonyOS 6.1.1 / API 24 |
 | HAP | 无签名 |
-| 更新日期 | 2026-11-21 |
+| 更新日期 | 2026-11-30 |
 
 ---
 
